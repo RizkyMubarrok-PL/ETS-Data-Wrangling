@@ -1,0 +1,526 @@
+employee_id,name,department,salary,hire_date,performance_score,is_manager
+EMP-0311,ADI Prasetyo S.E.,Ops,2291834.0,12/11/2022,99.0,Staff
+EMP-0391,Made Wijaya,IT,6203171.0,04-25-2021,94.0,Staff
+EMP-0007,REZA Pratama Putra M.T.,Marketing,11158426.0,09-11-2023,79.0,No
+EMP-0185,ADI Rahayu,Marketing Dept,7553074.0,2018-07-08,74.0,FALSE
+EMP-0079,Dr. Agus Mega Nugroho S.T.,Mkt Div,8183522.0,2020-08-22,90.0,0
+EMP-0408,Ir. joko Sutrisno,human resources,,12-22-2024,70.0,FALSE
+EMP-0355,,HR,7886235.0,23/06/2017,48.0,0
+EMP-0488,Dr. siti Saputra M.M.,Operations,5836904.0,22-09-2024,93.0,no
+EMP-0118,Sari Dewa Sutrisno Ph.D.,Finance,5662644.0,2019-03-01,52.0,N
+EMP-0138,Agus Dewa Wijaya S.E.,IT,7355877.0,02-07-2019,51.0,no
+EMP-0011,Ir. Hendra Pratama Setiawan,finance,7073165.0,08-03-2023,60.0,Staff
+EMP-0192,Komang Sri Rahayu S.E.,human resources,9691844.0,08-23-2019,81.0,N
+EMP-0076,Hendra Mega Nugroho M.M.,Ops,9643805.0,12-05-2017,78.0,Staff
+EMP-0440,Dewi Pratama Dewi S.T.,Financial,7888905.0,11/12/2017,92.0,Staff
+EMP-0480,Ir. Ani Kusuma,Fin,10239150.0,2017-04-02,89.0,Yes
+EMP0141,Dr. Wati Hidayat S.E.,Operations,8454920.0,2022-11-10,59.0,N
+EMP-0003,Ir. bambang Mega Pratama M.M.,,9295377.0,08-11-2020,53.0,no
+EMP-0156,Rudi Wijaya,Financial,6571297.0,2024-07-11,53.0,FALSE
+EMP-0377,Sari Pratama Wibowo M.Sc.,Human Resources,9744641.0,25-07-2022,73.0,FALSE
+EMP-0132,Ir. Siti Sri Saputra,Information Tech.,8137126.0,04/04/2019,82.0,Staff
+EMP-0476,Dr. dewa ayu Pratama,Ops,6986977.0,18/10/2022,76.0,1
+EMP-0281,Dr. Putri Hidayat,Technology Div,8227035.0,09/10/2017,65.0,Staff
+EMP-0292,kadek Rahayu M.T.,Market,7013998.0,2017-03-24,99.0,No
+EMP-0282,Ir. Maya Pratama Rahayu M.T.,human resources,9324261.0,26-03-2017,89.0,Staff
+,ani Setiawan S.E.,Technology Div,6645677.0,25/11/2024,92.0,yes
+EMP-0288,BUDI Sutrisno M.Sc.,Finance,9176634.0,21/01/2022,99.0,Yes
+EMP-0251,REZA Putra,Marketing,5478232.0,01-17-2017,71.0,No
+EMP-0465,maya PUTRA,Human Resource,7775344.0,09-22-2017,92.0,Staff
+EMP-0437,Ir. Maya Pratama Rahayu,H.R.,11257231.0,08/10/2018,77.0,0
+EMP-0313,,Keuangan,10524735.0,2017-08-11,73.0,FALSE
+EMP-0104,Dr. reza Wijaya,FINANCE,7009643.0,2021-06-07,63.0,0
+EMP-0056,Dian Sri Susanto M.Sc.,Mkt,9862560.0,04/12/2019,64.0,Staff
+EMP-0375,Ir. Ahmad Rahayu,HR,12306365.0,15/05/2023,71.0,0
+EMP-0339,Maya Mega Santoso,human resources,8825863.0,16-02-2017,63.0,No
+EMP-0031,Ir. Ani Hartono S.T.,Information Tech.,6796587.0,2017-11-05,86.0,no
+EMP-0074,,Human Resource,1321363.0,06-02-2020,89.0,Staff
+EMP-0333,Ir. Bambang Dewa Nugroho Ph.D.,Personnel,8151609.0,03-25-2023,95.0,N
+EMP-0069,Dr. Wati Putra S.E.,Mkt Div,8723272.0,07/04/2023,83.0,no
+EMP-0010,Dr. Andi Pratama Saputra M.M.,Personnel,9085120.0,08-11-2017,64.0,FALSE
+EMP-0080,Ir. made Kusuma,I.T.,4024862.0,24/10/2018,86.0,N
+EMP-0102,Komang Dewa Santoso,Operation,7158709.0,2020-05-05,,Y
+EMP-0105,Rina Mega Pratama S.E.,Finance Dept,7677429.0,01-18-2017,64.0,N
+EMP-0278,Dr. Wati Mega Nugroho S.E.,Keuangan,6799566.0,15/04/2024,94.0,FALSE
+EMP-0133,Lisa Wibowo,Technology Div,5875393.0,2018-08-25,86.0,Yes
+EMP-0439,Dr. Bambang SETIAWAN S.T.,human resources,4593235.0,23-02-2021,51.0,no
+EMP-0326,Ir. Joko Pratama Prasetyo S.T.,OPERATIONS,5571623.0,02-01-2018,57.0,no
+EMP-0073,Made Mega Susanto M.M.,Market,7928348.0,07-15-2017,50.0,Staff
+EMP-0229,Ir. BUDI SUTRISNO,H.R.,6569393.0,2018-11-09,74.0,N
+EMP-0358,Dr. andi Sutrisno S.T.,Operations,7422683.0,23/12/2024,54.0,N
+EMP-0078,rudi Wibowo Ph.D.,Human Resource,7401985.0,07/04/2021,60.0,0
+EMP-0172,Dr. Wati Mega Sari,Tech,6994102.0,2023-10-02,93.0,No
+EMP-0091,Dr. Wayan Pratama Wibowo M.T.,Marketing Dept,,,74.0,Staff
+EMP-0433,Ir. Dewa Ayu Pratama Susanto S.T.,Mkt Div,,31/12/2019,94.0,FALSE
+EMP-0235,Dr. Dian Dewa PUTRA S.T.,Mkt Div,11745183.0,2023-12-13,70.0,No
+EMP-0219,Hendra Sri Kusuma M.T.,information technology,7029273.0,28-01-2022,89.0,no
+EMP-0211,,human resources,28821478.0,28/04/2015,95.0,No
+EMP-0125,Dr. Made Sutrisno,Operasional,9173714.0,13/05/2020,82.0,N
+EMP-0181,TOMY Pratama Gunawan M.T.,Technology Div,9251335.0,24-09-2019,105.0,yes
+EMP-0463,Ir. Rina Sri NUGROHO M.M.,Tech,6600549.0,30/09/2016,68.0,N
+EMP-0350,Dr. Budi Hidayat M.Sc.,Operations,7573106.0,09/02/2016,97.0,No
+EMP-0337,Ir. Wati Setiawan Ph.D.,Mkt,6349006.0,06/08/2018,86.0,FALSE
+EMP-0235,Dr. Dian Dewa PUTRA S.T.,Mkt Div,12287888.0,2023-12-13,67.0,No
+EMP-0319,Maya Hidayat M.Sc.,HR Dept,8648333.0,23/10/2017,57.0,No
+EMP-0381,Ir. REZA Mega Nugroho M.T.,Ops Dept,6320556.0,02-03-2021,95.0,Staff
+EMP-0071,agus Nugroho,human resources,8722791.0,2023-02-22,84.0,Staff
+EMP-0399,Ir. Hendra Dewa Gunawan Ph.D.,FINANCE,7770920.0,2015-01-27,75.0,
+EMP-0149,Ahmad Sri Rahayu S.E.,Operations,9043883.0,24-03-2021,73.0,No
+EMP-0085,BUDI Dewi,Marketing Dept,6383013.0,08-20-2023,86.0,No
+EMP-0064,Ir. rina Dewi M.M.,information technology,5607587.0,06/10/2016,93.0,1
+,Ir. Agus Dewi S.T.,information technology,11065478.0,28/11/2023,51.0,No
+EMP-0090,,OPERATIONS,9026535.0,28/05/2020,53.0,0
+EMP-0246,Komang Putra,MARKETING,7330998.0,01-05-2022,73.0,N
+EMP-0178,Dr. Rina Susanto,Financial,10907068.0,03-14-2020,95.0,TRUE
+EMP-0034,kadek Gunawan,Keuangan,5884578.0,04-02-2023,62.0,0
+EMP-0077,Bambang Mega Santoso M.Sc.,Mkt Div,,26/07/2019,57.0,Staff
+EMP-0083,BUDI Sri Hidayat,Mkt,10955788.0,14-10-2022,84.0,N
+EMP-0001,Agus Hidayat,Mkt,8993428.0,17/06/2016,77.0,Manager
+EMP-0012,Dr. RINI Wijaya M.M.,HR,7068540.0,19/08/2024,57.0,FALSE
+EMP-0248,Dr. Dewa Ayu PRASETYO M.Sc.,IT Department,6693342.0,2018-03-12,98.0,Yes
+EMP-0023,Nunung Pratama PRASETYO,OPERATIONS,,,69.0,no
+EMP-0254,REZA Rahayu,Ops Dept,10064931.0,05-12-2021,99.0,Staff
+EMP-0427,Dr. Yudi Dewa Setiawan,Mkt,6070153.0,2015-08-10,89.0,0
+EMP-0226,Dr. Putri Kusuma M.T.,Ops Dept,10177901.0,11-30-2017,75.0,Staff
+EMP-0500,Dr. Andi Sutrisno Ph.D.,Finance Dept,5701573.0,2015-03-17,106.0,FALSE
+EMP-0159,Ir. Siti Pratama Setiawan,human resources,5617393.0,21/04/2021,51.0,Staff
+EMP-0453,ahmad Nugroho M.M.,Operation,6028548.0,11-27-2018,84.0,No
+EMP-0019,TOMY Sutrisno,Marketing Dept,6183952.0,2022-09-18,53.0,Staff
+EMP-0183,Dr. Andi Mega Wibowo,IT Department,5858215.0,11-21-2015,89.0,Staff
+EMP-0336,sari Pratama Saputra S.E.,Mkt,7705885.0,09-14-2023,53.0,Y
+EMP-0016,RINI Putra,information technology,6875425.0,25/06/2021,54.0,Staff
+EMP-0387,Ir. Joko Hartono Ph.D.,Mkt Div,8683512.0,2024-06-22,63.0,FALSE
+EMP-0040,Dr. Putri Rahayu M.M.,I.T.,8393722.0,2023-10-25,59.0,Staff
+EMP-0486,Ir. REZA Mega Prasetyo,FINANCE,5155493.0,10/09/2024,99.0,N
+EMP-0047,Ir. Siti SETIAWAN,Mkt Div,7078722.0,28/12/2015,89.0,No
+EMP-0094,Ir. Yudi Pratama Prasetyo Ph.D.,Marketing Dept,1160467.0,2023-12-22,74.0,Y
+EMP-0168,Dr. REZA Santoso,Finance Dept,11793586.0,10/11/2018,69.0,No
+EMP-0210,RINI Prasetyo M.M.,Information Tech.,15705463.0,06-21-2016,50.0,N
+EMP-0371,Putri Hartono M.T.,Marketing,8049020.0,02-15-2017,58.0,N
+EM-0378,Hendra Pratama Santoso,Mkt Div,8366684.0,17-11-2022,66.0,
+EMP-0290,Maya Wijaya,Market,6754601.0,03-11-2017,77.0,FALSE
+EMP-0469,Dr. Dewi Dewa Nugroho Ph.D.,HR Dept,6938998.0,03-06-2018,83.0,Staff
+EMP-0413,REZA Mega Saputra,I.T.,4931772.0,,83.0,N
+EM-0303,ADI Kusuma,MARKETING,9494587.0,09-20-2022,59.0,Staff
+EMP-0432,Yudi Mega Setiawan S.E.,H.R.,3921536.0,22-07-2022,59.0,no
+EMP-0154,Ir. dewi Sari M.M.,finance,8464507.0,24-12-2016,78.0,no
+EMP-0221,RINI Sutrisno S.T.,Operations,12629317.0,23-11-2018,70.0,Staff
+EMP-0070,Yudi Dewa Sari S.T.,Keuangan,6709760.0,2016-01-05,61.0,FALSE
+EMP-0363,Dr. TOMY Pratama Sutrisno M.T.,Marketing,7782480.0,2024-03-27,52.0,Staff
+EMP-0484,Dr. maya Pratama Sutrisno,information technology,8406927.0,2022-05-28,84.0,no
+EMP-0174,Ir. ahmad KUSUMA,Marketing Dept,8682304.0,20-07-2022,57.0,FALSE
+EMP-0353,Ir. agus Setiawan M.T.,Human Resources,9715319.0,2020-11-23,78.0,FALSE
+EMP-0232,Dr. Putri Sri Wijaya M.Sc.,finance,8432917.0,22-06-2023,87.0,Staff
+EMP-0212,Ir. Siti Sri Susanto M.M.,Ops,10271131.0,2022-06-10,86.0,
+EMP-0193,REZA Pratama Pratama,FINANCE,8428187.0,23/01/2017,97.0,
+EMP-0447,Wati Rahayu S.T.,finance,8733196.0,04-17-2021,89.0,N
+EMP-0325,TOMY Dewi,HR Dept,5987965.0,18-08-2018,96.0,TRUE
+EMP-0223,Siti Mega Sari,Marketing,,10/01/2024,58.0,no
+EMP-0155,Dr. Rina Kusuma,MARKETING,8586145.0,08-08-2020,25.0,FALSE
+EMP-0423,Ahmad Rahayu S.E.,Operation,7502072.0,03/09/2019,76.0,Staff
+EMP-0177,Dr. Rina Sri Pratama M.M.,Keuangan,8026004.0,2019-04-10,75.0,N
+EMP-0361,Made Sri Hartono S.T.,Information Tech.,9038693.0,2024-03-21,91.0,TRUE
+EMP-0416,Dr. Dian Rahayu,HR Dept,6503027.0,09-12-2016,105.0,FALSE
+EMP-0205,Dr. Ahmad Sri Saputra,Operasional,5244661.0,12-06-2021,89.0,0
+EMP-0341,Dewa Ayu Hartono,Technology Div,6355559.0,2021-11-16,97.0,Staff
+EMP-0279,Ir. RINI Sutrisno Ph.D.,FINANCE,8139604.0,05-14-2016,78.0,N
+EMP-0456,Ir. Dian Dewa Sari,Tech,6414254.0,,73.0,TRUE
+EMP-0365,Dr. Wati Rahayu Ph.D.,Information Tech.,9380288.0,27/03/2023,61.0,Yes
+EMP-0087,bambang Sri Susanto M.Sc.,Information Technology,9830804.0,12-09-2023,68.0,FALSE
+EMP-0184,Ir. RINI Gunawan S.E.,Ops Dept,8467223.0,11-08-2018,75.0,Staff
+EMP-0196,Ir. REZA Sri NUGROHO S.T.,Finance Dept,8770635.0,05/05/2023,86.0,N
+EMP-0407,Hendra Pratama RAHAYU,I.T.,29664176.0,2017-12-21,67.0,0
+EMP-0020,,Personnel,5175393.0,2019-08-02,68.0,0
+EMP-0349,Dr. Sari Sari M.T.,human resources,6563112.0,06-11-2020,68.0,yes
+EMP-0057,wayan Dewa Dewi M.T.,Mkt Div,6321565.0,2017-04-06,73.0,
+EMP-0372,Budi Sutrisno,Operasional,8995997.0,11-25-2020,83.0,Staff
+EMP-0348,RINI Saputra,Technology Div,5185072.0,07/04/2017,70.0,1
+EMP-0479,Budi Dewa NUGROHO M.Sc.,Fin,14157762.0,2015-09-04,92.0,No
+EMP-0249,BUDI Mega Sutrisno,Finance Dept,11530908.0,,78.0,No
+EMP-0026,Dewi Mega Pratama,SDM,8221845.0,19-08-2022,96.0,FALSE
+EMP-0452,Ir. nunung HIDAYAT,Human Resource,9910285.0,2019-10-01,89.0,0
+EMP-0043,Ir. Joko Pratama Nugroho S.T.,Marketing Dept,7768703.0,17/02/2022,59.0,FALSE
+EMP-0474,Agus Pratama Kusuma M.T.,HR,10733749.0,,58.0,no
+EMP-0262,Komang Sri Putra,Finance,2964757.0,26/02/2023,69.0,0
+EMP-0173,Agus Sri Susanto Ph.D.,Mkt Div,7845797.0,2018-12-25,55.0,no
+EMP-0291,Ir. Sari Putra,Mkt Div,7583755.0,2022-02-28,98.0,N
+EMP-0127,Dr. Kadek Dewa Gunawan M.M.,Operation,6018927.0,06-01-2019,88.0,0
+EMP-0343,Ir. reza Santoso M.M.,H.R.,8489933.0,2022-03-10,56.0,FALSE
+EMP-0032,Sari Prasetyo M.M.,H.R.,11704556.0,2021-06-24,20.0,no
+EMP-0114,Ahmad Mega Wijaya,Finance,12926484.0,31-07-2022,89.0,N
+EMP-0230,Ir. Maya Dewi S.T.,Operation,9359195.0,05/04/2020,75.0,0
+EMP-0228,tomy Nugroho Ph.D.,Tech,5844510.0,01-01-2015,,yes
+EMP-0430,Ani Setiawan,Human Resources,4482521.0,08-31-2018,94.0,No
+emp-0058,Sari Sri Kusuma S.T.,Market,,08/03/2017,87.0,no
+EMP-0382,Dr. Komang Wibowo M.M.,Operasional,6801215.0,2020-08-29,72.0,FALSE
+EMP-0025,Dr. Bambang Saputra,OPERATIONS,6911235.0,2021-11-11,61.0,0
+EMP-0018,wayan Pratama Rahayu,Financial,8628495.0,03-17-2019,75.0,FALSE
+EMP-0266,Ir. Bambang Santoso M.Sc.,OPERATIONS,5504434.0,01-11-2018,98.0,Staff
+EMP-0067,rina Putra Ph.D.,Operasional,7855980.0,07-19-2019,60.0,0
+EMP-0315,Dewa Ayu SUSANTO Ph.D.,Operations,10610958.0,13-01-2024,50.0,N
+EMP-0468,Dr. Komang Sri Gunawan M.M.,Human Resources,9515015.0,12/10/2022,92.0,No
+EMP-0095,Dewa Ayu Santoso S.T.,human resources,7215784.0,2019-08-17,67.0,N
+EMP_0457,ahmad Mega Hidayat S.E.,Market,7785939.0,2016-11-24,71.0,
+EMP-0355,,HR,7961968.0,23/06/2017,51.0,0
+EMP-0024,Ir. ahmad Sri Wijaya,Ops,5150504.0,2021-05-01,98.0,TRUE
+EMP-0250,Agus Kusuma S.E.,Keuangan,8809963.0,27/07/2024,92.0,0
+EMP-0273,Ir. Dian Sri Rahayu M.M.,SDM,10326328.0,13-09-2023,68.0,N
+EMP-0028,Bambang Wibowo,Mkt Div,,20-08-2019,69.0,FALSE
+EMP-0006,Putri Pratama Setiawan M.M.,OPERATIONS,7531726.0,28-07-2017,98.0,Staff
+EMP-0117,Yudi Mega Setiawan M.T.,Mkt,7930576.0,05-07-2024,55.0,
+,,Finance Dept,6560312.0,15-04-2020,62.0,N
+EMP-0500,Dr. Andi Sutrisno Ph.D.,Finance Dept,5234401.0,2015-03-17,98.0,FALSE
+EMP-0395,Dr. Nunung Dewa Setiawan S.T.,Market,10358880.0,01/01/2015,71.0,no
+EMP-0017,Putri Putra M.T.,Technology Div,5974338.0,29/10/2020,55.0,FALSE
+EMP-0490,ADI Pratama SUTRISNO S.E.,FINANCE,9763280.0,13/09/2020,79.0,no
+EMP-0376,Ir. ADI Pratama Putra S.E.,Technology Div,6465305.0,2023-08-05,93.0,No
+,Joko Kusuma,Ops,11046060.0,26/02/2019,64.0,No
+EMP-0489,Dr. Rina Prasetyo S.E.,Finance,11374283.0,04-08-2017,93.0,FALSE
+EMP-0449,Putri Hartono,Human Resource,6972266.0,26-12-2017,85.0,FALSE
+EMP-0061,Ir. Maya Mega Dewi Ph.D.,,7041652.0,23/07/2022,80.0,0
+EMP-0111,Dewi Pratama Prasetyo,I.T.,4162458.0,2024-05-18,51.0,0
+EMP-0335,REZA WIJAYA,Fin,9950239.0,2021-12-13,65.0,Staff
+EMP-0275,Maya Santoso,Fin,6036983.0,01-13-2017,79.0,Staff
+EMP-0030,Dr. Kadek Sari,IT Department,7416613.0,09-04-2021,87.0,Y
+EMP-0366,Dr. Rudi Pratama Rahayu M.Sc.,MARKETING,7197559.0,2024-05-10,69.0,N
+EMP-0186,Dr. Joko Pratama Rahayu M.T.,,9428001.0,2022-04-28,82.0,FALSE
+EMP-0027,Siti Sri Hartono,Market,5698013.0,,50.0,0
+EMP-0008,Dr. Made Pratama Wijaya S.T.,Human Resource,9534869.0,06/12/2018,87.0,no
+EMP-0182,Maya Nugroho,Market,6285685.0,09/07/2024,15.0,FALSE
+EMP-0478,Made Pratama SUTRISNO S.T.,HR Dept,8622500.0,11-12-2017,74.0,N
+EMP-0109,Dr. Sari Wibowo Ph.D.,Ops Dept,8515101.0,04-26-2017,82.0,0
+EMP-0038,Agus Kusuma,Ops,4080660.0,02-15-2016,55.0,
+EMP-0158,Dr. TOMY Mega Saputra S.T.,Finance,8947666.0,2018-05-13,94.0,yes
+EMP-0494,Ir. Hendra Mega Prasetyo,Human Resource,6277432.0,12-08-2020,68.0,No
+EMP-0119,Dr. Ahmad Dewa Nugroho S.E.,OPERATIONS,10285646.0,2020-07-09,56.0,FALSE
+emp-0115,Rina Dewa Santoso Ph.D.,I.T.,7615278.0,19/11/2021,88.0,Staff
+EMP-0272,Wayan Gunawan M.Sc.,,5128276.0,2015-08-18,72.0,N
+EMP-0176,maya Sri Rahayu Ph.D.,IT,9654366.0,22/12/2024,96.0,FALSE
+EMP-0209,rina Saputra S.E.,HR,9030095.0,12-21-2019,72.0,N
+EMP-0204,Dewi Mega Prasetyo M.T.,Human Resources,10107604.0,2016-03-01,63.0,FALSE
+EMP-0145,made Dewa Hartono M.M.,Tech,8519766.0,06-16-2021,80.0,no
+EMP-0195,Ir. RINI Sutrisno M.M.,HR,8346362.0,2022-06-04,54.0,Staff
+EMP-0389,Ir. Rina Dewa Prasetyo S.E.,Marketing,9900848.0,,89.0,Staff
+EMP-0401,,Information Tech.,4811145.0,2024-08-06,94.0,FALSE
+EMP-0424,,Market,9943142.0,10-02-2024,80.0,0
+EMP-0498,Dian Hartono,HR,7619323.0,28-09-2018,66.0,no
+EMP-0403,Ir. wayan Wijaya,human resources,8010487.0,,72.0,0
+EMP-0470,Ir. REZA Nugroho,Ops,6848364.0,13/04/2020,58.0,0
+EMP-0142,Dr. Ani Kusuma M.Sc.,HR Dept,,04-02-2019,25.0,no
+EMP-0385,Ani Sutrisno,Fin,6481735.0,2018-12-14,99.0,Manager
+EMP-0068,Dr. Rudi Sri Wibowo S.E.,I.T.,10007066.0,21/10/2020,58.0,No
+EMP-0224,Made Sutrisno S.T.,Operasional,4735014.0,2019-12-15,53.0,0
+EMP-0169,Yudi Wibowo,Mkt,7509224.0,14/08/2019,60.0,Staff
+EMP-0189,Dr. Budi Wibowo M.Sc.,Information Tech.,6306413.0,16-01-2018,92.0,0
+EMP-0462,Nunung Sri Hartono,Technology Div,8070527.0,2017-03-28,69.0,FALSE
+EMP-0396,,Operasional,7061649.0,11/03/2018,92.0,No
+EMP-0238,ADI Sri Hartono,,8372909.0,2021-02-23,76.0,1
+EMP-0194,Dewi Dewa Saputra,Operation,5508522.0,05-27-2016,53.0,FALSE
+EMP-0082,dian Pratama Saputra Ph.D.,Marketing Dept,,2024-10-28,79.0,No
+EMP-0110,Ahmad Dewa Sari M.Sc.,Operations,7851108.0,04-10-2017,96.0,yes
+EMP-0461,Rina Putra,Operations,11929450.0,03-05-2024,96.0,no
+,Ir. TOMY Dewa Sutrisno,Operasional,,17/02/2024,96.0,FALSE
+EMP-0093,,Fin,6595894.0,08-04-2022,91.0,FALSE
+EMP-0153,Dr. Dewi Sri Wibowo M.T.,FINANCE,6639951.0,21/04/2020,54.0,0
+EMP-0245,Dr. Dewa Ayu Sri Nugroho S.T.,Operations,5599407.0,21-11-2015,55.0,N
+EMP-0415,Sari Nugroho S.E.,Operation,8664628.0,22-11-2023,86.0,No
+EMP-0111,Dewi Pratama Prasetyo,I.T.,4484140.0,2024-05-18,60.0,0
+EMP-0084,Dr. Maya Pratama M.Sc.,MARKETING,6963460.0,25-03-2019,70.0,0
+EMP-0104,Dr. reza Wijaya,FINANCE,6395445.0,2021-06-07,72.0,0
+EMP-0166,Lisa Pratama Ph.D.,Human Resources,8825562.0,2017-11-30,76.0,Staff
+EMP-0164,Andi PUTRA M.T.,information technology,6358635.0,05/05/2020,75.0,no
+EMP-0200,Kadek Sri Dewi Ph.D.,Mkt Div,5714059.0,08-11-2024,77.0,No
+EMP-0256,,Operations,7031532.0,2017-02-08,98.0,0
+EMP-0075,Ir. Bambang Pratama Prasetyo,Marketing,2760510.0,12/06/2021,71.0,No
+EMP-0324,Joko Nugroho S.E.,HR,12184775.0,2021-02-04,77.0,No
+EMP-0239,Ir. rudi Wibowo M.T.,Mkt Div,6676427.0,11-02-2017,66.0,No
+EMP-0497,hendra Sutrisno M.M.,Personnel,5925508.0,2020-12-08,98.0,FALSE
+EMP-0120,Ir. Made Santoso M.M.,HR Dept,9503866.0,07-03-2020,57.0,Yes
+EMP-0305,Ir. Wati Pratama Pratama,Market,7958197.0,10-15-2017,95.0,No
+EMP-0313,,Keuangan,9650833.0,2017-08-11,78.0,FALSE
+EMP-0267,Ir. putri Mega Wijaya S.E.,Financial,11264823.0,30-06-2018,56.0,0
+EMP-0070,Yudi Dewa Sari S.T.,Keuangan,6832657.0,2016-01-05,65.0,FALSE
+EMP-0422,Maya Mega Gunawan S.T.,Keuangan,11510682.0,26-11-2018,70.0,FALSE
+EMP-0493,Made Dewa Saputra,HR,8154737.0,02-02-2017,61.0,no
+EMP-0306,,human resources,8234655.0,09/08/2020,83.0,no
+EMP-0393,Ir. Komang Pratama Pratama M.M.,Human Resources,47419136.0,14-01-2019,88.0,no
+EMP-0438,TOMY Pratama Prasetyo,Tech,5239797.0,03/05/2020,95.0,No
+EMP-0404,Dr. Dewi Putra,Human Resources,8093961.0,22/01/2016,86.0,Manager
+EMP-0285,Dr. Kadek Dewa Wibowo S.E.,Operations,12266067.0,20-04-2020,50.0,no
+EMP-0287,Dr. Siti Pratama GUNAWAN M.T.,IT Department,7696430.0,08-16-2018,96.0,N
+EMP-0037,Dr. Joko Pratama Nugroho Ph.D.,IT,8417727.0,01-04-2020,82.0,FALSE
+EMP-0197,Ir. Dewa Ayu HIDAYAT Ph.D.,Operations,6232285.0,05-12-2017,57.0,0
+EMP-0140,Ir. ADI Sari S.T.,Ops Dept,5538271.0,12-05-2017,54.0,FALSE
+EMP-0384,Dr. Putri Mega Saputra M.Sc.,FINANCE,6948490.0,26-12-2020,66.0,Staff
+EMP-0263,Yudi Gunawan,Operasional,1517465.0,11/08/2017,71.0,no
+EMP-0298,Wati Sri Hidayat S.T.,Personnel,8614599.0,2016-11-16,78.0,FALSE
+EMP-0299,Dr. reza Pratama Setiawan,FINANCE,32127379.0,22/07/2021,88.0,yes
+EMP-0060,Sari Hartono S.T.,Finance,9951090.0,11-24-2021,79.0,Staff
+EMP-0112,Dr. Siti Dewa Putra Ph.D.,Marketing,7946972.0,30/09/2016,63.0,Yes
+EMP-0276,Dr. Nunung Sutrisno,HR Dept,8924207.0,,78.0,No
+EMP-0269,Ir. ADI Pratama S.E.,Marketing Dept,7119911.0,25/10/2022,81.0,No
+EMP-0412,Ir. Ahmad Gunawan,MARKETING,5750716.0,05-19-2021,87.0,Yes
+EMP-0151,TOMY NUGROHO M.Sc.,Marketing,8500986.0,03-14-2017,78.0,No
+EMP-0017,Putri Putra M.T.,Technology Div,5848064.0,29/10/2020,48.0,FALSE
+EMP-0039,bambang Dewa Dewi,FINANCE,5343628.0,13-09-2020,99.0,no
+EMP-0330,Dr. Dewi Sri Sutrisno,FINANCE,9256691.0,2021-01-27,73.0,Yes
+EMP-0199,Dian Mega Gunawan Ph.D.,Information Technology,8116417.0,27/01/2016,98.0,Yes
+EMP-0451,Ir. budi Pratama Wijaya,FINANCE,7874642.0,05-04-2016,88.0,yes
+EMP-0147,REZA Dewa Dewi,Tech,5526099.0,2023-01-31,85.0,no
+EMP-0456,Ir. Dian Dewa Sari,Tech,5915365.0,,77.0,TRUE
+EMP-0148,Ir. Wayan Dewa WIJAYA,Human Resource,5359087.0,01-07-2024,94.0,0
+EMP-0322,,Finance,9190314.0,01-02-2021,52.0,N
+EMP-0300,Dr. Hendra Dewa Gunawan M.T.,Mkt Div,9259258.0,06-10-2019,52.0,
+EMP-0124,Dr. Dewi Saputra M.Sc.,SDM,5196298.0,10-08-2015,78.0,N
+EMP-0454,sari Hartono M.T.,I.T.,9008093.0,2018-08-06,83.0,No
+EMP-0097,BUDI Dewa Wibowo M.T.,finance,8592241.0,2022-11-10,57.0,no
+EMP-0144,Dr. Dewi Mega Sari,Fin,8369268.0,01-06-2017,62.0,Staff
+EMP-0240,Ir. Hendra Wijaya Ph.D.,MARKETING,9704867.0,22-11-2024,92.0,Manager
+EMP-0332,Rudi Sri Dewi Ph.D.,OPERATIONS,6205491.0,14-09-2023,81.0,FALSE
+EMP-0098,Dr. Dewi Prasetyo M.M.,information technology,8522111.0,2017-10-13,88.0,No
+EMP-0417,Lisa Pratama Gunawan,Human Resource,11102304.0,05/04/2024,87.0,No
+EMP-0369,Dr. REZA Mega Wijaya,Ops Dept,8195352.0,02-19-2016,87.0,Yes
+EMP-0123,,Marketing Dept,10805589.0,05-31-2023,96.0,No
+EMP-0184,Ir. RINI Gunawan S.E.,Ops Dept,8964945.0,11-08-2018,67.0,Staff
+EMP-0203,RINI Nugroho M.T.,MARKETING,10166102.0,16/11/2020,78.0,Y
+EMP-0247,Ir. Dewa Ayu Pratama SAPUTRA Ph.D.,Fin,2973030.0,2020-10-17,82.0,no
+EMP-0321,Ir. agus Mega Susanto,Operasional,8193992.0,2021-04-08,110.0,Staff
+EMP-0312,Hendra Gunawan,Information Tech.,10197554.0,30-05-2016,56.0,Yes
+EMP-0370,Budi Dewa Pratama Ph.D.,Ops Dept,6453980.0,17-12-2020,,FALSE
+EMP-0495,dewa ayu Mega Gunawan,Information Tech.,11046248.0,15/04/2021,86.0,Staff
+EMP-0418,Yudi Hartono S.E.,SDM,8231349.0,2021-09-04,61.0,no
+EMP-0297,Dr. Rudi Sri SUTRISNO,I.T.,9799200.0,22/08/2018,,No
+EMP0126,Dr. Kadek Gunawan M.T.,Financial,12380911.0,2020-08-20,79.0,no
+EMP-0317,Ir. Joko Wijaya M.M.,,9363906.0,29-03-2015,73.0,No
+EMP-0224,Made Sutrisno S.T.,Operasional,4774568.0,2019-12-15,58.0,0
+EMP-0441,Ir. Ahmad Pratama Wijaya Ph.D.,Ops,8768131.0,21-06-2019,50.0,Staff
+EMP-0220,Ir. dewa ayu Saputra,OPERATIONS,8163748.0,2020-11-14,64.0,Staff
+EMP-0130,Ir. Nunung Pratama Hartono Ph.D.,Fin,6993049.0,16/07/2018,78.0,N
+EMP-0443,Dr. Nunung Mega Wijaya S.T.,Finance Dept,3865116.0,07-19-2023,75.0,No
+EMP-0302,Putri Susanto,Ops Dept,6879638.0,08-07-2021,59.0,no
+EMP-0406,reza Dewa Setiawan,Tech,9245700.0,10-01-2016,55.0,FALSE
+EMP-0398,Yudi Dewa Saputra,Fin,10707745.0,2024-12-25,53.0,0
+EMP-0429,Ir. BUDI Kusuma M.M.,Information Tech.,10116849.0,07-31-2018,61.0,No
+EMP-0374,Ir. yudi Setiawan M.T.,Human Resources,9918542.0,06-04-2021,84.0,no
+EMP-0308,Ahmad Mega WIJAYA,MARKETING,1491915.0,09/07/2023,72.0,FALSE
+EMP-0295,Budi Dewa Nugroho M.M.,HR,8714031.0,04-07-2016,53.0,no
+EMP-0458,Ir. Dewa Ayu Mega Santoso M.T.,I.T.,5929515.0,29-11-2021,54.0,1
+EMP-0357,Dr. Wayan Sari S.T.,finance,7962974.0,09-05-2022,96.0,Y
+EMP-0113,Ir. Dewi Dewa Wibowo Ph.D.,,30930670.0,06/05/2016,89.0,
+EMP-0180,nunung Hartono,HR Dept,13440338.0,2022-03-08,61.0,0
+EMP-0323,Bambang Mega Susanto S.T.,Financial,6363559.0,02-16-2017,82.0,FALSE
+,dian Mega Nugroho S.E.,I.T.,5994941.0,02-23-2015,50.0,0
+EM-0347,Ir. Maya Pratama Putra M.Sc.,HR Dept,5103831.0,01/01/2017,,No
+,Dr. Budi Sri Sutrisno M.T.,Information Tech.,10642845.0,04-17-2019,86.0,N
+EMP-0394,REZA Susanto,Market,11662918.0,07-01-2020,58.0,No
+EMP-0234,Kadek Dewa Gunawan M.Sc.,human resources,6696799.0,04-08-2023,56.0,No
+EMP-0472,TOMY Mega Santoso,Mkt,3396158.0,04-20-2023,51.0,yes
+EMP-0477,Dr. Wayan Susanto,Finance,9153114.0,23/03/2019,50.0,no
+EMP-0165,dewa ayu Sri Sari M.Sc.,Finance,9926752.0,2020-01-17,92.0,1
+EMP-0318,Dian Pratama Nugroho M.Sc.,Fin,7379466.0,01-07-2019,72.0,No
+EMP-0137,Sari Pratama,HR,6433493.0,2020-04-14,71.0,Staff
+EMP-0198,Siti Sri WIJAYA M.M.,Ops Dept,8307450.0,15/06/2019,91.0,Staff
+EMP-0259,Ir. Komang Sri Nugroho S.E.,human resources,8887639.0,31/01/2017,69.0,Staff
+EMP-0233,Ir. TOMY Mega Wibowo M.T.,Operation,8091144.0,,51.0,No
+EMP-0116,Ir. Lisa Dewa Wibowo,Keuangan,8603095.0,28/07/2023,55.0,1
+EMP-0121,RINI Sutrisno S.T.,,9582064.0,2023-07-28,,no
+EMP-0419,Dr. Wayan Sri Santoso M.T.,Marketing Dept,10358594.0,03-06-2015,72.0,Staff
+EMP-0225,Sari Sri Santoso S.E.,Information Technology,7056136.0,07-02-2019,59.0,N
+EMP-0425,rina Mega Kusuma S.T.,Marketing Dept,9290752.0,21/05/2023,55.0,no
+EMP-0354,Ir. rini Hidayat S.E.,Information Tech.,7680123.0,2015-07-21,67.0,No
+EMP-0128,Ir. Nunung Sutrisno S.E.,Fin,6867405.0,16/02/2020,76.0,N
+EMP-0100,Dr. putri Dewa Putra,Financial,,2022-07-22,60.0,0
+EMP-0286,budi Hidayat,,4095824.0,2022-08-23,63.0,No
+EMP-0434,made Sri Kusuma,Information Technology,9435085.0,28-06-2017,66.0,Manager
+EMP-0108,ADI Kusuma,Ops Dept,,2024-10-14,66.0,FALSE
+EMP-0442,Dr. TOMY Kusuma,,7934611.0,09-05-2023,85.0,no
+EMP-0342,Ir. maya Kusuma,Ops,8487374.0,14-08-2018,67.0,FALSE
+EMP-0134,Yudi Sri Hidayat M.T.,IT Department,8947185.0,2021-11-14,76.0,1
+EMP-0383,Nunung Kusuma,information technology,3752209.0,05-17-2022,,No
+EMP0045,Dr. Agus Dewa Saputra S.E.,Operation,5042956.0,03-26-2024,51.0,0
+EMP-0487,,Keuangan,6706854.0,2015-03-20,86.0,0
+EMP-0066,yudi Pratama Hartono M.Sc.,Ops Dept,10712480.0,17-12-2018,63.0,1
+EMP-0284,Made Setiawan M.T.,HR Dept,5524369.0,11-04-2020,67.0,N
+EMP-0086,BUDI Rahayu M.T.,information technology,34946390.0,2023-06-30,54.0,FALSE
+EMP-0243,Ir. RINI Hidayat,Finance Dept,,16-04-2024,74.0,no
+EMP-0187,Dr. Dewi Santoso S.E.,Finance,,2022-12-19,96.0,Y
+EMP-0405,Dr. BUDI Dewa Saputra,Mkt Div,7099869.0,2020-02-29,60.0,N
+EMP-0160,adi Sri Setiawan Ph.D.,Keuangan,9313107.0,20/06/2019,76.0,FALSE
+emp-0013,Dr. Ahmad Mega Hartono S.E.,Fin,8483925.0,06-03-2018,75.0,no
+EMP-0036,Ir. Dian Wijaya S.T.,OPERATIONS,5558313.0,05-22-2023,52.0,0
+EMP-0029,wati Prasetyo,Tech,6798723.0,2017-01-02,63.0,FALSE
+EMP-0171,Lisa Susanto M.Sc.,Information Tech.,6220971.0,06-20-2021,89.0,Yes
+EMP-0143,Dr. BUDI Hidayat Ph.D.,Operasional,4785034.0,19-02-2018,87.0,N
+EMP-0421,Dr. Ahmad Dewa Santoso S.E.,Market,29334340.0,2023-08-24,71.0,0
+EMP-0368,,Marketing Dept,8025185.0,28/10/2020,86.0,Y
+EMP-0222,Dr. joko Mega Saputra,Ops Dept,4265470.0,01-19-2021,96.0,0
+EMP-0096,Ir. ADI Setiawan M.T.,Financial,5072970.0,16/10/2020,89.0,N
+EMP-0052,Joko Sri Wibowo,Mkt Div,7229835.0,2019-06-30,58.0,N
+EMP-0241,Dr. RINI Kusuma,SDM,6414959.0,06-05-2019,93.0,FALSE
+EMP-0397,Andi Saputra M.Sc.,Human Resource,4573731.0,10-21-2020,95.0,Staff
+EMP-0352,Ahmad Hidayat M.Sc.,Financial,10950712.0,18-05-2022,85.0,Staff
+EMP-0400,Ir. Agus Santoso,Market,10475633.0,06-27-2017,78.0,FALSE
+EMP-0179,Ani Dewa Hidayat,Marketing Dept,7470686.0,09-26-2024,92.0,Manager
+EMP-0042,Dr. Andi Pratama M.M.,Mkt Div,8342737.0,20-10-2016,72.0,N
+EMP-0496,Dr. Nunung Dewa Pratama S.T.,Market,,06-12-2015,93.0,0
+EMP-0409,Budi Nugroho Ph.D.,Mkt,8240591.0,2017-08-12,91.0,No
+EMP-0207,Ir. ADI Gunawan,Mkt Div,9030071.0,06-21-2018,71.0,Y
+EMP-0283,Dr. bambang Dewa Hidayat M.Sc.,Personnel,11172034.0,31/03/2023,68.0,N
+EMP-0359,Ir. Yudi Sri Kusuma M.M.,FINANCE,8645437.0,01/04/2020,69.0,Staff
+EMP-0255,ADI NUGROHO M.M.,Human Resource,,19-01-2018,70.0,yes
+EMP-0435,Ir. Rina GUNAWAN S.T.,IT,11004714.0,01-04-2018,75.0,No
+EMP-0005,Ir. Komang Mega Pratama,Operasional,7531693.0,28-10-2022,55.0,No
+EMP-0257,Yudi Mega SARI,HR,10533822.0,03-21-2015,20.0,Staff
+EMP-0473,Ir. Dian Pratama Nugroho,Ops Dept,,2017-04-14,58.0,Y
+EMP-0101,Ir. Siti Dewa Prasetyo,IT,5169259.0,11-08-2015,81.0,Staff
+EMP-0227,Andi Sri Santoso M.M.,IT,8128560.0,28/05/2018,90.0,Staff
+EMP-0450,hendra Pratama Wibowo,Ops,5881573.0,17/08/2018,98.0,0
+,Dr. Putri Wibowo,Market,9302783.0,09-09-2024,75.0,1
+EMP-0445,Andi Sari,Operation,33902418.0,21-06-2020,70.0,Manager
+EMP-0172,Dr. Wati Mega Sari,Tech,6368379.0,2023-10-02,87.0,No
+EMP-0099,Dr. RINI Dewa Gunawan,,8010227.0,16-01-2016,89.0,Staff
+EMP-0293,Ir. Maya Wibowo S.T.,Tech,6821270.0,14/12/2024,79.0,N
+EMP-0216,Dr. Bambang Pratama Ph.D.,I.T.,9517938.0,24-02-2021,85.0,FALSE
+EMP-0062,Wati Pratama Wibowo,Mkt Div,7628682.0,01-13-2019,98.0,Y
+EMP-0048,Ir. Wayan Pratama Setiawan S.E.,Personnel,10114244.0,12-13-2017,51.0,No
+EMP-0033,Ir. TOMY PRASETYO S.E.,Keuangan,7973006.0,07-09-2023,85.0,FALSE
+EMP-0268,,Operation,5139717.0,02-03-2019,50.0,no
+EM-0328,,Technology Div,9583325.0,2020-01-15,84.0,Staff
+EMP-0201,Dewi Nugroho Ph.D.,Marketing,8715575.0,24/02/2021,80.0,0
+EMP-0471,ADI Mega Putra,Personnel,7449897.0,09-21-2018,75.0,0
+EMP-0028,Bambang Wibowo,Mkt Div,,20-08-2019,75.0,FALSE
+EMP-0411,Putri Rahayu,Finance,9423230.0,12-01-2016,90.0,Y
+EMP-0231,,Marketing,6539267.0,18-09-2022,60.0,No
+EMP-0261,Dr. Rudi Pratama,Human Resource,6146139.0,27-05-2016,98.0,No
+EMP-0379,Joko Hidayat M.T.,MARKETING,12379606.0,25/11/2024,59.0,no
+EMP-0289,Dr. REZA Sutrisno M.T.,I.T.,8561984.0,09/05/2023,51.0,FALSE
+EMP-0163,RINI Saputra S.E.,Information Technology,10317191.0,2024-02-16,85.0,no
+EMP-0392,Maya Wijaya Ph.D.,IT Department,8983838.0,2019-03-17,74.0,no
+EMP-0448,Made Pratama Wijaya,Human Resource,6120240.0,19/09/2017,60.0,No
+EMP-0139,,Information Technology,9627034.0,04-08-2020,59.0,Staff
+EMP-0063,maya Sri Gunawan S.T.,Keuangan,5787330.0,06/05/2022,54.0,FALSE
+EMP-0136,Siti Pratama Kusuma,HR,27800973.0,2017-08-29,53.0,0
+EMP-0129,RINI Mega Prasetyo,Operations,,31-10-2022,85.0,N
+EMP-0075,Ir. Bambang Pratama Prasetyo,Marketing,2904244.0,12/06/2021,68.0,No
+EMP-0009,Ir. Ahmad Sri Dewi,Tech,7061051.0,10-09-2019,51.0,Staff
+EMP-0327,Kadek Pratama Santoso Ph.D.,SDM,10316222.0,10-10-2015,83.0,Staff
+EMP-0491,nunung Gunawan,Human Resource,7984055.0,16-07-2018,87.0,0
+EMP-0065,,Mkt,9625052.0,04-02-2018,99.0,No
+EMP-0301,Ir. Dian Pratama Sari M.M.,IT Department,6342010.0,06/02/2015,81.0,FALSE
+EMP-0015,Dr. Dewi Mega RAHAYU S.E.,I.T.,4550164.0,,93.0,no
+EMP-0157,Dr. Wayan Prasetyo M.M.,Operation,11731549.0,22-10-2023,61.0,TRUE
+EMP-0041,Dewa Ayu Gunawan,MARKETING,9476933.0,25/12/2023,54.0,0
+emp-0380,Ir. agus Dewi S.E.,Tech,6383403.0,,79.0,N
+EMP-0485,Dr. Yudi Dewa Pratama,Ops Dept,6487299.0,2022-06-08,52.0,Staff
+EMP-0426,adi Putra,Ops Dept,27544562.0,09-02-2022,76.0,Staff
+EMP-0217,Wayan GUNAWAN Ph.D.,Personnel,6454350.0,07-07-2016,72.0,Staff
+EMP-0410,ahmad Mega Sari M.T.,Keuangan,9028878.0,2024-02-05,85.0,No
+emp-0280,Ir. Lisa Sri Hartono S.E.,SDM,7229373.0,26-04-2019,79.0,FALSE
+EMP-0369,Dr. REZA Mega Wijaya,Ops Dept,8582465.0,02-19-2016,84.0,Yes
+,Joko Dewa Putra M.M.,Ops,6939485.0,29/08/2021,96.0,No
+EMP-0338,Dr. budi Mega Santoso S.E.,finance,,20-05-2022,70.0,0
+EMP-0237,Dian Dewa Susanto,I.T.,3949715.0,08/12/2023,83.0,Yes
+EMP-0208,Ir. Putri Rahayu,Ops,9027572.0,2017-10-10,60.0,N
+EMP-0213,Ir. Maya Pratama Wibowo,information technology,9908004.0,2024-08-25,70.0,Staff
+EMP-0296,Komang Mega HARTONO,Marketing Dept,6614181.0,05-02-2022,50.0,FALSE
+EMP-0482,Sari Dewa Prasetyo,I.T.,6088919.0,05/05/2022,74.0,no
+EMP-0252,Lisa Dewa Saputra M.T.,Operations,9835724.0,01/04/2018,75.0,No
+EMP-0324,Joko Nugroho S.E.,HR,11763902.0,2021-02-04,85.0,No
+EMP-0483,Dr. Hendra Prasetyo,Operation,4787107.0,30-09-2015,88.0,FALSE
+,Ir. Made Pratama Prasetyo S.E.,IT,9220741.0,02/03/2019,,FALSE
+EMP-0351,Ani Hartono,Mkt Div,,27-05-2021,25.0,TRUE
+EMP-0270,Putri Pratama Saputra,Fin,8261481.0,14/09/2018,62.0,Staff
+EMP-0202,Dr. Wati Gunawan M.Sc.,H.R.,9121569.0,18-04-2015,58.0,Staff
+EMP-0162,Joko Pratama Kusuma M.T.,Finance,9574169.0,09-03-2015,85.0,Staff
+EMP-0044,Wayan Wijaya,Operation,7397793.0,08/01/2024,93.0,1
+EMP-0218,Ir. Wayan Setiawan,Ops,7526363.0,17-08-2021,50.0,Staff
+EMP-0402,Ir. Andi Dewa Nugroho M.T.,HR,6801250.0,2015-03-30,83.0,No
+EMP-0191,Ahmad Susanto M.Sc.,human resources,7106970.0,22-05-2023,93.0,No
+EMP-0310,Dr. Putri Hartono,Financial,7595615.0,03-25-2022,81.0,0
+EMP-0260,Ir. Bambang Sri Pratama,,9549268.0,2018-03-01,90.0,Yes
+EMP-0106,,Information Tech.,8808102.0,08-05-2020,82.0,No
+EMP-0054,Ir. REZA Mega Gunawan,Technology Div,9223353.0,,58.0,0
+EMP-0390,Ir. Lisa Pratama S.E.,,6846193.0,10-28-2021,51.0,FALSE
+EMP-0002,Hendra Sri Pratama Ph.D.,OPERATIONS,7723471.0,09-09-2023,60.0,no
+EMP-0466,Lisa Sutrisno M.T.,Operasional,7558061.0,2024-09-28,66.0,FALSE
+EMP-0199,Dian Mega Gunawan Ph.D.,Information Technology,7973074.0,27/01/2016,104.0,Yes
+EMP-0050,Dr. Wayan Susanto,Technology Div,4473920.0,30/10/2021,50.0,FALSE
+EMP-0420,Bambang Putra M.M.,Finance,8135037.0,18/11/2015,91.0,Staff
+EMP-0081,REZA Kusuma,Market,7560656.0,,63.0,1
+EMP-0206,Ir. Dian Dewa Kusuma,Finance Dept,6124350.0,12-12-2015,90.0,Staff
+EMP-0035,Dian Pratama Kusuma M.M.,Financial,9645090.0,03/08/2024,92.0,No
+EMP-0431,tomy Gunawan,Market,5633483.0,19/09/2016,56.0,Staff
+EMP-0264,Ir. Hendra Gunawan,SDM,5951225.0,,77.0,FALSE
+EMP-0428,RINI Sri Santoso S.T.,OPERATIONS,9372103.0,17/11/2020,83.0,no
+EMP-0499,Dr. TOMY Dewa SUTRISNO S.T.,Marketing,6248763.0,05-31-2019,59.0,No
+EMP-0367,Dr. Ahmad Wibowo S.E.,I.T.,8448185.0,11-16-2015,54.0,0
+,Dr. Budi Sri Sutrisno M.T.,Information Tech.,9937290.0,04-17-2019,94.0,N
+EMP-0340,Ir. Lisa Pratama Saputra S.T.,HR,6872551.0,08-03-2023,80.0,0
+EMP-0249,BUDI Mega Sutrisno,Finance Dept,11689263.0,,76.0,No
+EMP0053,Dr. Budi Mega Dewi M.T.,information technology,6646156.0,24/12/2022,66.0,No
+EMP-0346,Dr. Kadek Nugroho,Operation,8464100.0,06-29-2015,82.0,Staff
+EMP-0265,Ir. Siti Rahayu S.T.,Personnel,7494864.0,07-14-2020,89.0,Staff
+EMP-0242,Dewi Santoso S.T.,IT,39269458.0,30-10-2016,73.0,
+EMP-0014,Dr. Komang Santoso M.T.,finance,4173440.0,11-21-2017,94.0,Yes
+EMP-0316,Dian Pratama Wijaya S.E.,Operation,8042008.0,03-23-2023,52.0,No
+EMP-0089,Ir. Sari Dewa Putra Ph.D.,Human Resources,6940480.0,31/07/2021,75.0,FALSE
+EMP-0388,Ani Kusuma S.T.,Financial,11752342.0,16-08-2019,58.0,No
+EMP-0274,Dr. Maya Sutrisno M.M.,H.R.,8020466.0,20-10-2015,81.0,FALSE
+EMP-0167,Dr. Lisa Sari Ph.D.,Tech,9644120.0,2019-01-15,,
+EMP-0329,Ir. Hendra Sri Wibowo Ph.D.,H.R.,9248240.0,2024-03-10,81.0,No
+EMP-0139,,Information Technology,10393830.0,04-08-2020,62.0,Staff
+EMP-0135,Ir. Komang Mega Prasetyo S.E.,MARKETING,6161152.0,2017-02-05,82.0,no
+EMP-0307,TOMY Mega SANTOSO M.M.,Keuangan,10555330.0,2022-09-10,82.0,1
+EMP-0233,Ir. TOMY Mega Wibowo M.T.,Operation,8217562.0,,58.0,No
+EMP-0320,Dr. Bambang Sutrisno S.E.,Technology Div,38112785.0,10-06-2020,96.0,1
+EMP-0244,,finance,9731510.0,2017-06-22,56.0,Staff
+EMP-0055,Dewi Hidayat,Mkt Div,10061999.0,07-03-2022,60.0,FALSE
+EMP-0364,Ir. Dewi Dewi,Information Technology,8803423.0,06/12/2020,72.0,Staff
+EMP-0051,Ir. Andi PUTRA,HR Dept,8648168.0,15-02-2023,86.0,
+EMP-0481,,MARKETING,7744165.0,06-08-2015,91.0,N
+EMP-0175,Dr. Bambang Sri Wijaya,Information Technology,8553382.0,09-09-2023,72.0,FALSE
+EMP-0446,Ir. Dewi Putra,HR,9339345.0,04-25-2022,60.0,
+EMP-0190,Ir. maya Mega Pratama M.T.,IT Department,4970306.0,2023-10-04,61.0,FALSE
+EMP-0066,yudi Pratama Hartono M.Sc.,Ops Dept,9713263.0,17-12-2018,69.0,1
+EMP-0464,Ir. Nunung Pratama Saputra S.E.,MARKETING,8427960.0,05/04/2016,84.0,Staff
+EMP-0188,budi Sri Sari M.Sc.,Keuangan,7854342.0,15-10-2021,89.0,no
+EMP-0476,Dr. dewa ayu Pratama,Ops,7501928.0,18/10/2022,66.0,1
+EMP-0170,Dr. Rudi Sri Hidayat Ph.D.,Operations,6492528.0,12-09-2018,59.0,N
+EMP-0059,Lisa Mega Rahayu,FINANCE,8662527.0,10-17-2023,84.0,Staff
+,Ir. Wati Dewa Santoso S.T.,Human Resource,11289935.0,12-26-2021,89.0,No
+EMP-0049,Wayan Susanto,,8687237.0,27/02/2019,69.0,0
+EMP-0345,Siti Dewa Kusuma,Operations,7057923.0,13/11/2020,56.0,FALSE
+EMP-0236,Wati Susanto M.T.,Operations,9267838.0,09-11-2021,76.0,FALSE
+EMP-0253,Dr. Lisa Rahayu,Human Resources,12244312.0,21-02-2022,77.0,0
+EMP-0022,Ir. wayan Gunawan,Financial,7548447.0,2019-10-12,82.0,0
+EMP-0314,,Human Resources,9627019.0,2021-04-06,57.0,Staff
+EMP-0460,Ir. rina Dewa Santoso M.M.,Ops Dept,5604244.0,10/12/2019,,No
+EMP-0161,ahmad Dewi M.M.,Operation,6050637.0,09-29-2022,80.0,Staff
+EMP-0277,Made Sari,,8398119.0,01-03-2024,98.0,Staff
+EMP-0444,Ir. Komang Mega Nugroho Ph.D.,Human Resources,7821760.0,05-23-2020,78.0,yes
+EMP-0192,Komang Sri Rahayu S.E.,human resources,9712798.0,08-23-2019,85.0,N
+EMP-0386,Ir. Agus Wibowo,OPERATIONS,8300788.0,2021-03-03,66.0,N
+EMP-0294,Dr. Joko Sri Pratama,finance,9699204.0,09-07-2024,87.0,N
+EMP-0414,Dr. Wayan Pratama M.T.,Marketing Dept,10555354.0,2023-02-11,66.0,Staff
+EMP-0492,Dr. joko DEWI,Keuangan,10959888.0,20/09/2024,83.0,No
+EMP-0344,Ir. Komang Pratama S.T.,Technology Div,,28/03/2016,59.0,FALSE
+EMP-0258,Wati Susanto M.T.,Personnel,6584661.0,23/07/2015,66.0,No
+EMP-0309,Kadek Sutrisno M.Sc.,H.R.,9094195.0,2015-09-02,77.0,no
+EMP-0150,Ir. Wayan Dewa Setiawan S.T.,Human Resources,8593969.0,08-08-2024,64.0,N
+EMP-0131,BUDI Mega Hartono Ph.D.,Fin,4898673.0,02-18-2015,87.0,No
+EMP-0152,Dr. komang Sri Prasetyo S.E.,information technology,8692896.0,12-21-2023,57.0,no
+EMP-0360,Dr. dian Dewi M.T.,Operasional,6345538.0,18-01-2019,60.0,N
+EMP-0100,Dr. putri Dewa Putra,Financial,,2022-07-22,63.0,0
+EMP-0373,Made Sri Saputra S.E.,IT,10902287.0,05-23-2021,93.0,no
+EMP-0088,Ir. Made Sutrisno,Ops,40144370.0,23-08-2022,63.0,0
+EMP-0459,Ir. Kadek Sri Gunawan M.M.,SDM,6892701.0,12-27-2021,,no
+EMP-0331,Dr. nunung Sari S.T.,Information Tech.,,03/02/2020,63.0,Staff
+EMP-0215,Ir. Made DEWI M.T.,,7369462.0,2020-03-28,,FALSE
+EMP-0467,budi Sri Putra,Operation,,2015-02-26,94.0,N
+EMP-0122,wati Sutrisno,Tech,6181225.0,06-18-2019,64.0,
+EMP-0021,Ir. Kadek Pratama Prasetyo Ph.D.,IT,10931298.0,03-12-2016,69.0,TRUE
+EMP0072,Ahmad Mega Susanto,MARKETING,11076073.0,2018-11-24,84.0,Manager
+EMP-0107,Nunung Wijaya S.T.,Personnel,,08-19-2017,74.0,Staff
+EMP-0271,Siti Sri Saputra M.M.,OPERATIONS,10882547.0,06-17-2024,79.0,no
+EMP-0436,Ir. rini Sri Rahayu,Personnel,8148190.0,08-29-2016,70.0,FALSE
+EMP-0103,Andi Sutrisno M.M.,finance,7314571.0,12-19-2018,82.0,
